@@ -1,5 +1,5 @@
 ## Data Exploration
-* produce the sized arrow graph you've thought about
+* all done
 
 ##  SR Learning
 * read the rest of SRSE Sample Queries
