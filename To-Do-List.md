@@ -1,8 +1,6 @@
 ## Data Exploration
 
 * convert DataExploration.ipynb to use MySQL to query directly rather than load the csv
-* upgrade the vega calc to use the values in the db
-* change the arrival prices to use parent order data
 * produce the sized arrow graph you've thought about
 
 ##  SR Learning
