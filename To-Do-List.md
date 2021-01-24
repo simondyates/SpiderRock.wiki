@@ -1,6 +1,4 @@
 ## Data Exploration
-
-* convert DataExploration.ipynb to use MySQL to query directly rather than load the csv
 * produce the sized arrow graph you've thought about
 
 ##  SR Learning
